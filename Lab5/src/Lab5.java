@@ -37,6 +37,7 @@ class RPGcharacter{
         if(die()) return;
         if(A.die()) return;
         A.takeAttack(this.damage);
+        IO.println(name+" attack "+A.name);
         if(A.die()) kill += 2;
         if(kill >= 10) IO.println("You can up level!!");
     }
